@@ -17,7 +17,7 @@ After cloning, you will find the standalone prediction tool in the `predLPMO_v2`
 
 ```bash
 conda env create -f predLPMO_env.yml
-conda activate predslpmo
+conda activate predlpmo
 ```
 
 ### Option 2: pip
