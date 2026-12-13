@@ -6,6 +6,6 @@ The dataset is organized into the following folders:
 - **Positive_Dataset:** Contains curated LPMO sequences belonging to the eight target LPMO families.
 - **Negative_Dataset:** Contains curated non-LPMO sequences representing the nine selected non-LPMO auxiliary activity families.
 - **Model_Dataset:** Contains the following subfolders:
-  - **Training_Set:** Contains LPMO and non-LPMO sequences used to train the PredLPMO v2.0 model.
+  - **Training_Set:** Contains LPMO and non-LPMO sequences used to train the PreDSLpmo v2.0 model.
   - **Validation_Set:** Contains LPMO and non-LPMO sequences used for model validation and performance assessment.
-  - **Independent_Set:** Contains an independent collection of LPMO and non-LPMO sequences, separate from the training and validation datasets, used to evaluate the generalization performance of PredLPMO v2.0.
+  - **Independent_Set:** Contains an independent collection of LPMO and non-LPMO sequences, separate from the training and validation datasets, used to evaluate the generalization performance of PreDSLpmo v2.0
