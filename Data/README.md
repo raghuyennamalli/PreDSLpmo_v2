@@ -3,9 +3,13 @@ Lytic Polysaccharide Monooxygenases (LPMOs) are copper-dependent enzymes that ca
 
 The dataset is organized into the following folders:
 
-- **Positive_Dataset:** Contains curated LPMO sequences belonging to the eight target LPMO families.
-- **Negative_Dataset:** Contains curated non-LPMO sequences representing the nine selected non-LPMO auxiliary activity families.
 - **Model_Dataset:** Contains the following subfolders:
   - **Training_Set:** Contains LPMO and non-LPMO sequences used to train the PreDSLpmo v2.0 model.
   - **Validation_Set:** Contains LPMO and non-LPMO sequences used for model validation and performance assessment.
   - **Independent_Set:** Contains an independent collection of LPMO and non-LPMO sequences, separate from the training and validation datasets, used to evaluate the generalization performance of PreDSLpmo v2.0
+
+- **Positive_Dataset:** Contains curated LPMO sequences belonging to the eight target LPMO families. 
+- **Negative_Dataset:** Contains curated non-LPMO sequences representing the nine selected non-LPMO auxiliary activity families.
+
+In Positive_Dataset and Negative_Dataset, there are four fasta file sets for each family: (i) cleaned, which contain the cleaned FASTA files (e.g., AA9_combined_cleaned.fasta), (ii) cleaned_AA_multidomain_filtered, containing sequences where proteins with multiple AA family domains were removed (e.g., AA9_combined_cleaned_filtered.fasta), (iii) CD-HIT, containing redundancy-reduced sequences generated using CD-HIT (e.g., AA9_combined_cdhit.fasta), and (iv) CD-HIT_AA_multidomain_filtered, containing CD-HIT sequences after removal of proteins with multiple AA family domains (e.g., AA9_combined_cdhit_filtered.fasta).
+  
