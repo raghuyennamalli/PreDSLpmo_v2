@@ -1,10 +1,5 @@
 #!/usr/bin/env Rscript
-# Authors: Kavin S. Arulselvan,
-#          Priyadharshini Pulavendean,
-#          Vaishnavi Saravanan,
-#          Ragothaman M. Yennamalli, SASTRA Deemed to be University
-# Version: 1.0
-# Last Modified: 2025-02-17
+
 # Description:
 #   Extracts various protein features from amino acid sequences in a FASTA file.
 #   Calculates entropy measures, amino acid frequencies, physicochemical properties,
