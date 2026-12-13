@@ -33,7 +33,7 @@ pip install -r requirements.txt
 From inside the `PreDSLpmo_v2_Setup` folder:
 
 ```bash
-python predLPMO.py <input.fasta> <output.csv>
+python PreDSLpmo_v2.py <input.fasta> <output.csv>
 ```
 
 Example:
