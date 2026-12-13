@@ -1,9 +1,4 @@
 #!/usr/bin/env python3
-# Authors: Kavin S. Arulselvan,
-#          Priyadharshini Pulavendean,
-#          Vaishnavi Saravanan,
-#          Ragothaman M. Yennamalli, SASTRA Deemed to be University
-# Version: 1.0
 # Last Modified: 2025-04-14
 # Description:
 #   This script interactively extracts user-specified columns from a family-specific
