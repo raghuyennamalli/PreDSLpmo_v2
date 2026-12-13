@@ -11,13 +11,13 @@ https://predlpmo.in
 git clone https://github.com/raghuyennamalli/PreDSLpmo_v2.git
 ```
 
-After cloning, you will find the standalone prediction tool in the `predLPMO_v2` folder. 
+After cloning, you will find the standalone prediction tool in the `PreDSLpmo_v2_Setup` folder. 
 
 ### Option 1: conda (recommended)
 
 ```bash
-conda env create -f predLPMO_env.yml
-conda activate predlpmo
+conda env create -f PreDSLpmo_env.yml
+conda activate preDSLpmo
 ```
 
 ### Option 2: pip
@@ -30,7 +30,7 @@ pip install -r requirements.txt
 
 ## Usage
 
-From inside the `predLPMO_v2` folder:
+From inside the `PreDSLpmo_v2_Setup` folder:
 
 ```bash
 python predLPMO.py <input.fasta> <output.csv>
@@ -39,7 +39,7 @@ python predLPMO.py <input.fasta> <output.csv>
 Example:
 
 ```bash
-python predLPMO.py sample.fasta results.csv
+python PreDSLpmo_v2.py sample.fasta results.csv
 ```
 
 ### Input
