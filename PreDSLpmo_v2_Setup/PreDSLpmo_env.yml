@@ -1,4 +1,4 @@
-name: predLPMO
+name: preDSLpmo
 channels:
   - conda-forge
 dependencies:
